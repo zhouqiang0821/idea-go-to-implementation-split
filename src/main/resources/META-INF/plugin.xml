@@ -1,0 +1,23 @@
+<idea-plugin>
+    <id>dev.zq.ide.go-to-implementation-split</id>
+    <name>Go to Implementation in Right Split</name>
+    <vendor email="local@example.invalid" url="https://local.invalid">zq local tools</vendor>
+
+    <description><![CDATA[
+        Adds an editor action that opens the declaration or implementation under the caret in the right editor split.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.java</depends>
+
+    <actions>
+        <action
+            id="dev.zq.ide.split.GoToImplementationInRightSplit"
+            class="dev.zq.ide.split.GoToImplementationInRightSplitAction"
+            text="Go to Implementation in Right Split"
+            description="Open the declaration or implementation under caret in the right editor split">
+            <add-to-group group-id="EditorPopupMenu" anchor="after" relative-to-action="GotoImplementation"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="control alt B"/>
+        </action>
+    </actions>
+</idea-plugin>
