@@ -1,5 +1,7 @@
 # Go to Implementation in Right Split
 
+[English](README.md) | [中文](README.zh-CN.md)
+
 Local IntelliJ IDEA plugin that adds an editor action:
 
 ```text
@@ -19,6 +21,21 @@ Ctrl + Alt + B
 ```
 
 On a Windows keyboard connected to macOS, this shortcut uses the physical `Ctrl` and `Alt` keys.
+
+## Documentation Language
+
+This repository provides documentation in English and Simplified Chinese:
+
+- [English](README.md)
+- [中文](README.zh-CN.md)
+
+The plugin action name stays in English for now:
+
+```text
+Go to Implementation in Right Split
+```
+
+Keeping the action name in English makes it easy to search from IntelliJ IDEA's `Find Action`.
 
 ## Behavior
 
